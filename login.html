@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Авторизация</title>
+<link rel="stylesheet" href="login.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Авторизация</h1>
+
+    <!-- Вход пользователя -->
+    <form action="order.html" method="post">
+        <input type="text" name="login" placeholder="Логин" required>
+        <input type="password" name="password" placeholder="Пароль" required>
+        <button type="submit">Войти как пользователь</button>
+    </form>
+
+    <br>
+
+    <!-- Вход администратора -->
+    <form action="admin.html" method="post">
+        <input type="text" value="Admin" readonly>
+        <input type="password" value="Wizard" readonly>
+        <button type="submit">Войти как администратор</button>
+    </form>
+
+    <p><a href="register.html">Еще не зарегистрированы? Регистрация</a></p>
+
+
+</div>
+
+</body>
+</html>

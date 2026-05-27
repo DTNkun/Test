@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Оформление заказа</title>
+<link rel="stylesheet" href="order.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Оформление заказа</h1>
+
+    <form action="orders.html" method="post">
+        <select name="type" required>
+            <option value="">Выберите вид расклада</option>
+            <option>Любовь</option>
+            <option>Финансы</option>
+            <option>Творчество</option>
+        </select>
+
+        <input type="date" name="date" required>
+
+        <label><input type="radio" name="payment" required> Наличными</label>
+        <label><input type="radio" name="payment"> Перевод по номеру телефона</label>
+
+        <button type="submit">Отправить</button>
+    </form>
+
+    <p><a href="orders.html">Посмотреть мои предсказания</a></p>
+
+
+</div>
+
+</body>
+</html>
